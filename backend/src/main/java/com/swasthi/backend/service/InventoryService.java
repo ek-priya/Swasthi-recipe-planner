@@ -27,9 +27,17 @@ public class InventoryService {
         return inventoryRepository.findById(id);
     }
 
-    public Inventory updateInventory(String id, Inventory updatedInventory) {
-        updatedInventory.setId(id);
-        return inventoryRepository.save(updatedInventory);
+    public Optional<Inventory> getIngredient(String ingredientName) {
+        return inventoryRepository.findByIngredientNameIgnoreCase(ingredientName);
+    }
+
+    public Inventory updateInventory(String id, Inventory inventory) {
+        inventory.setId(id);
+        return inventoryRepository.save(inventory);
+    }
+
+    public Inventory saveInventory(Inventory inventory) {
+        return inventoryRepository.save(inventory);
     }
 
     public void deleteInventory(String id) {

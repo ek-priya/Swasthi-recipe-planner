@@ -10,14 +10,15 @@ public class Inventory {
     private String id;
 
     private String ingredientName;
+
     private double quantity;
+
     private String unit;
 
     public Inventory() {
     }
 
-    public Inventory(String id, String ingredientName, double quantity, String unit) {
-        this.id = id;
+    public Inventory(String ingredientName, double quantity, String unit) {
         this.ingredientName = ingredientName;
         this.quantity = quantity;
         this.unit = unit;

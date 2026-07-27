@@ -13,4 +13,5 @@ public interface RecipeRepository extends MongoRepository<Recipe, String> {
     List<Recipe> findByMealType(String mealType);
 
     List<Recipe> findByWeightLossFriendly(boolean weightLossFriendly);
+
 }

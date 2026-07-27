@@ -12,7 +12,7 @@ public class Recipe {
     private String id;
 
     private String name;
-    private List<String> ingredients;
+    private List<RecipeIngredient> ingredients;
     private int calories;
     private String mealType;
     private boolean requiresSprouting;
@@ -39,13 +39,13 @@ public class Recipe {
         this.name = name;
     }
 
-    public List<String> getIngredients() {
-        return ingredients;
-    }
+    public List<RecipeIngredient> getIngredients() {
+    return ingredients;
+}
 
-    public void setIngredients(List<String> ingredients) {
-        this.ingredients = ingredients;
-    }
+    public void setIngredients(List<RecipeIngredient> ingredients) {
+    this.ingredients = ingredients;
+}
 
     public int getCalories() {
         return calories;
